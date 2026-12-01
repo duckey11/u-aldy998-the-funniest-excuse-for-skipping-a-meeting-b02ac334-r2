@@ -10,7 +10,7 @@ import os
 
 ENTRY = (
     "Outlook auto-declined the meeting: it read the agenda "
-    "and sent the organizer an invoice for my time."
+    "and billed the organizer for my time."
 )
 
 
